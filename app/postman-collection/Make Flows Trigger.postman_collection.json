@@ -1,0 +1,100 @@
+{
+  "info": {
+    "_postman_id": "5c974d04-7421-4fcb-aac0-deaf60149dde",
+    "name": "Make Flows",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "39032749"
+  },
+  "item": [
+    {
+      "name": "Gmail Flow",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email_to\": \"soomrocars@gmail.com\",\r\n    \"subject\": \"test\",\r\n    \"body\": \"test\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://hook.us2.make.com/",
+          "protocol": "https",
+          "host": [
+            "hook",
+            "us2",
+            "make",
+            "com"
+          ],
+          "path": [
+            "bzh6c8r6ntvvz7kwyegvss9iib3jkhdl"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Calendar Flow",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"test\",\r\n    \"attendee_email\": \"soomrocars@gmail.com\",\r\n    \"attendee_name\": \"soomro\",\r\n    \"from_time\": \"2026-01-29T08:00:00Z\",\r\n    \"to_time\": \"2026-01-29T08:30:00Z\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://hook.us2.make.com/",
+          "protocol": "https",
+          "host": [
+            "hook",
+            "us2",
+            "make",
+            "com"
+          ],
+          "path": [
+            "2uv5owvfskf0ayz2282ad3dwnzhj7l22"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Doc Generation",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"file_name\": \"test\",\r\n    \"content\": \"hi\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://hook.us2.make.com/",
+          "protocol": "https",
+          "host": [
+            "hook",
+            "us2",
+            "make",
+            "com"
+          ],
+          "path": [
+            "sji7q1lih9c7fgkrbeims1chs5v4780y"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
